@@ -12,13 +12,12 @@ git_source(:github) do |repo_name|
 end
 
 if next?
-  gem "rails", "~> 8.1.0"
-  gem "mutex_m"
+  gem "rails", github: "rails/rails", branch: "main"
 else
-  gem "rails", "~> 8.0.0"
+  gem "rails", "~> 8.1.0"
 end
 
-# Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
+gem "mutex_m"
 gem "rails-observers"
 gem "csv"
 
@@ -73,7 +72,12 @@ group :development, :test do
   # Call 'byebug' anywhere in the code to stop execution and get a debugger console
   gem "byebug", platforms: [:mri, :mingw, :x64_mingw]
   # Adds support for Capybara system testing and selenium driver
-  gem "rspec-rails", "~> 6.1"
+  if next?
+    # rspec-rails 6.x does not load against Rails main
+    gem "rspec-rails", github: "rspec/rspec-rails", branch: "main"
+  else
+    gem "rspec-rails", "~> 6.1"
+  end
   gem "faker"
   gem "shoulda-matchers", "~> 3.1"
   gem "rails-controller-testing"
