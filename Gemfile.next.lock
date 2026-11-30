@@ -103,20 +103,6 @@ GIT
       zeitwerk (~> 2.6)
 
 GIT
-  remote: https://github.com/rspec/rspec-rails.git
-  revision: f34b48ee6e8c1a94ed6871ca10ce40874e2fb149
-  branch: main
-  specs:
-    rspec-rails (8.2.0.pre)
-      actionpack (>= 7.2)
-      activesupport (>= 7.2)
-      railties (>= 7.2)
-      rspec-core (>= 3.13.0, < 5.0.0)
-      rspec-expectations (>= 3.13.0, < 5.0.0)
-      rspec-mocks (>= 3.13.0, < 5.0.0)
-      rspec-support (>= 3.13.0, < 5.0.0)
-
-GIT
   remote: https://github.com/twalpole/apparition.git
   revision: 7db58cc6b0e4ca4141b074ff27d5936a1b8874bf
   ref: 7db58cc6b0e4ca4141b074ff27d5936a1b8874bf
@@ -448,6 +434,14 @@ GEM
     rspec-mocks (3.13.8)
       diff-lcs (>= 1.2.0, < 2.0)
       rspec-support (~> 3.13.0)
+    rspec-rails (8.1.0)
+      actionpack (>= 7.2)
+      activesupport (>= 7.2)
+      railties (>= 7.2)
+      rspec-core (>= 3.13.0, < 5.0.0)
+      rspec-expectations (>= 3.13.0, < 5.0.0)
+      rspec-mocks (>= 3.13.0, < 5.0.0)
+      rspec-support (>= 3.13.0, < 5.0.0)
     rspec-support (3.13.7)
     rubocop (1.84.2)
       json (~> 2.3)
@@ -617,7 +611,7 @@ DEPENDENCIES
   rails-observers
   recursive-open-struct
   redcarpet (~> 3.5.1)
-  rspec-rails!
+  rspec-rails (~> 8.1)
   sass-rails (~> 6.0)
   sentry-rails
   sentry-ruby

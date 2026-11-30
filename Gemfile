@@ -72,12 +72,7 @@ group :development, :test do
   # Call 'byebug' anywhere in the code to stop execution and get a debugger console
   gem "byebug", platforms: [:mri, :mingw, :x64_mingw]
   # Adds support for Capybara system testing and selenium driver
-  if next?
-    # rspec-rails 6.x does not load against Rails main
-    gem "rspec-rails", github: "rspec/rspec-rails", branch: "main"
-  else
-    gem "rspec-rails", "~> 6.1"
-  end
+  gem "rspec-rails", "~> 8.1"
   gem "faker"
   gem "shoulda-matchers", "~> 3.1"
   gem "rails-controller-testing"
